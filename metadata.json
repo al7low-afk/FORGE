@@ -1,0 +1,6 @@
+{
+  "name": "3Z Fit - لياقة وتغذية ذكية",
+  "description": "تطبيق ويب متقدم للياقة البدنية والتغذية باللغة العربية مع عارض تكنيك بيوميكانيكي متحرك، ومساعد ذكي (أبولو 3Z)، ومولّد جداول تمارين مخصصة بالذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

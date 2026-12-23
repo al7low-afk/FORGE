@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #050908;
+    color: #f1f5f9;
+    font-family: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Refined obsidian emerald atmospheric backdrop */
+.app-canvas {
+  background-color: #050908;
+  background-image:
+    radial-gradient(ellipse 75% 45% at 80% -10%, rgba(16, 185, 129, 0.14), transparent 60%),
+    radial-gradient(ellipse 55% 40% at 10% 10%, rgba(6, 95, 70, 0.12), transparent 55%),
+    radial-gradient(ellipse 50% 45% at 50% 105%, rgba(16, 185, 129, 0.08), transparent 60%);
+}
+
+/* Single-elevation glassmorphism surface */
+.glass-surface {
+  background: rgba(11, 18, 16, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-surface-strong {
+  background: rgba(10, 17, 15, 0.88);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(52, 211, 153, 0.18);
+}
+
+.emerald-glow {
+  box-shadow: 0 0 28px rgba(16, 185, 129, 0.24);
+}
+
+.emerald-btn {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #04120d;
+  box-shadow: 0 6px 22px rgba(16, 185, 129, 0.25);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), filter 160ms ease, box-shadow 160ms ease;
+}
+
+.emerald-btn:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 8px 28px rgba(16, 185, 129, 0.34);
+}
+
+.emerald-btn:active {
+  transform: scale(0.98);
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.2);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.4);
+}
+
+/* Safe area padding for iOS notch / home indicator */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0px, env(safe-area-inset-top));
+}
+
+/* Hide scrollbars cleanly for horizontal tab scrollers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="38%" r="68%">
+      <stop offset="0%" stop-color="#0f2922" />
+      <stop offset="100%" stop-color="#050908" />
+    </radialGradient>
+    <linearGradient id="emGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="url(#bgGlow)" />
+  <rect x="36" y="36" width="440" height="440" rx="100" fill="none" stroke="rgba(52,211,153,0.18)" stroke-width="4" />
+  <g filter="url(#softGlow)" fill="url(#emGrad)">
+    <!-- Geometric angular FORGE "F" monogram -->
+    <path d="M164 128 H364 L338 190 H226 V236 H324 L298 298 H226 V384 H164 Z" />
+    <!-- Subtle forged spark accent -->
+    <polygon points="348,242 372,242 356,280 332,280" fill="#6ee7b7" opacity="0.85" />
+  </g>
+</svg>
